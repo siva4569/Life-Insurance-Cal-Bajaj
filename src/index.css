@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Roboto", "Helvetica", "Arial", sans-serif;
+  
+  --color-ippb-blue: #003A8F;
+  --color-ippb-orange: #F58220;
+  --color-bajaj-red: #D32F2F;
+  --color-accent-yellow: #FFC107;
+  
+  --color-app-bg: #F4F7FA;
+  --color-card-border: #E2E8F0;
+  --color-input-bg: #F8FAFC;
+}
+
+@layer base {
+  body {
+    @apply bg-app-bg text-slate-800 antialiased font-sans;
+  }
+}
